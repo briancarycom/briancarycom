@@ -12,7 +12,11 @@ I'm a Staff Software Engineer at [Mindr](https://www.mindrglobal.com/), which ru
 - **Platform:** I completed a major Postgres upgrade, added application performance monitoring and sped up the CI pipeline.
 - **Team:** I write product requirements, engineering designs and the team's guides to deploying, sizing work and reporting bugs.
 
-Before Mindr I was a principal engineer at Worklete. Earlier, I was the first full-time engineer at ReTargeter, then hired and led its first engineering team as Director of Engineering.
+## Before Mindr
+
+- **Worklete, 2018 to 2024:** Senior Software Engineer, then Principal from 2021.
+- **Perfect Audience and Marin Software, 2013 to 2018:** A foundational period for me. I joined Perfect Audience, a Y Combinator ad retargeting startup, as a Senior Software Engineer. Marin Software acquired it in 2014, and I continued there in the same role, where I designed and built a self-service creator for dynamic product ads.
+- **ReTargeter, 2011 to 2013:** First full-time engineer, then hired and led the first engineering team as Director of Engineering.
 
 ## Independent projects
 
